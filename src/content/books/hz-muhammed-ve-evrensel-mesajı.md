@@ -1,6 +1,6 @@
 ---
 title: Hz. Muhammed ve Evrensel Mesajı
-author: Prof. Dr. İbrahim Sarıçam
+author: İbrahim Sarıçam
 publisher: Diyanet İşleri Başkanlığı Yayınları
 pageCount: 493
 startDate: 2026-09-17
