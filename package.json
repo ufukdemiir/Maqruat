@@ -30,10 +30,10 @@
     "@astrojs/sitemap": "^3.7.8",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.5.1",
+    "astro": "^7.5.2",
     "chart.js": "^4.6.3",
     "fuse.js": "^7.5.0",
-    "marked": "^18.4.1",
+    "marked": "^18.4.2",
     "pdfmake": "^0.3.16",
     "tailwindcss": "^4.3.3"
   },
